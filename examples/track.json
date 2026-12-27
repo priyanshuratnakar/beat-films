@@ -1,0 +1,14 @@
+{
+ "bpm": 129, "seed": 7, "key": "D", "lead": "sitar", "drums": "dhol",
+ "sections": [
+  {"type": "prologue", "beats": 4},
+  {"type": "intro", "beats": 12},
+  {"type": "build", "beats": 8},
+  {"type": "silence", "beats": 4},
+  {"type": "drop", "beats": 4},
+  {"type": "wall", "beats": 8},
+  {"type": "lift", "beats": 4},
+  {"type": "end", "beats": 8}
+ ],
+ "pops": [{"beat": 32, "beats": 7, "count": 48}]
+}
